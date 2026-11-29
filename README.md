@@ -9,7 +9,7 @@ Capstone project repository by **Yash Verma** (Roll No: `2601010064`, Email: `26
 - `API/` — Live REST API responses (`github_profile.json`, `sample_posts.json`) and formatted summary (`api_summary.md`).
 - `Portfolio/` — Personal developer portfolio (`index.html`, `style.css`, `script.js`).
 - `index.html` — Root landing page for GitHub Pages deployment.
-- `Screenshots/` — Execution and profile screenshots (to be added in the final step).
+- `Screenshots/` — Execution and profile screenshots.
 
 ## How to Run the Scripts
 
