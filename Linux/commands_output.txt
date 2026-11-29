@@ -1,0 +1,61 @@
+=== ls -la ~ ===
+total 124
+drwxr-x--- 18 vboxuser vboxuser 4096 Nov 29 09:29 .
+drwxr-xr-x  3 root     root     4096 Oct  4 12:12 ..
+-rw-------  1 vboxuser vboxuser   38 Oct  7 10:11 .bash_history
+-rw-r--r--  1 vboxuser vboxuser  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 vboxuser vboxuser 3771 Feb 13  2026 .bashrc
+drwxr-x--- 15 vboxuser vboxuser 4096 Nov 13 16:06 .cache
+drwx------ 19 vboxuser vboxuser 4096 Nov 29 09:28 .config
+-rw-------  1 vboxuser vboxuser   73 Nov 29 09:28 .git-credentials
+-rw-rw-r--  1 vboxuser vboxuser  268 Nov 29 09:29 .gitconfig
+drwx------  4 vboxuser vboxuser 4096 Oct  4 12:33 .local
+-rw-r--r--  1 vboxuser vboxuser  807 Feb 13  2026 .profile
+drwx------  2 vboxuser vboxuser 4096 Oct  4 12:26 .ssh
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-clipboard-tty2-control.pid
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-clipboard-tty2-service.pid
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-draganddrop-tty2-control.pid
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-hostversion-tty2-control.pid
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-seamless-tty2-control.pid
+-rw-r-----  1 vboxuser vboxuser    6 Nov 29 09:05 .vboxclient-vmsvga-session-tty2-control.pid
+-rw-r-----  1 vboxuser vboxuser    5 Nov 29 09:05 .vboxclient-vmsvga-session-tty2-service.pid
+drwxr-xr-x  3 vboxuser vboxuser 4096 Oct  7 10:00 Desktop
+drwxrwxr-x  8 vboxuser vboxuser 4096 Nov 29 09:15 DeveloperPortfolio
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Documents
+drwxr-xr-x  7 vboxuser vboxuser 4096 Nov 13 16:31 Downloads
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Music
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Pictures
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Public
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Templates
+drwxr-xr-x  2 vboxuser vboxuser 4096 Oct  4 12:33 Videos
+drwxrwxr-x  2 vboxuser vboxuser 4096 Nov 13 16:29 cse103_backups
+drwxrwxr-x  3 vboxuser vboxuser 4096 Nov 13 16:09 cse103_lab
+drwx------  7 vboxuser vboxuser 4096 Nov 12 09:34 snap
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.5  0.4  26312 14216 ?        Ss   09:03   0:10 /usr/lib/systemd/systemd --switched-root --system --deserialize=51
+root           2  0.0  0.0      0     0 ?        S    09:03   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    09:03   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   09:03   0:00 [kworker/0:0H-kblockd]
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           678M  2.4M  675M   1% /run
+/dev/sda2        35G  7.0G   26G  22% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.7G  3.7M  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           339M  104K  339M   1% /run/user/1000
+/dev/sr0         51M   51M     0 100% /run/media/vboxuser/VBox_GAs_7.2.20
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.4Gi       232Mi        79Mi       881Mi       904Mi
+Swap:             0B          0B          0B
