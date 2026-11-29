@@ -4,8 +4,16 @@ Capstone project repository by **Yash Verma** (Roll No: `2601010064`, Email: `26
 
 ## Repository Structure
 
-- `Linux/` — System profile (`system_profile.md`), number system conversions, and CLI command outputs (`commands_output.txt`).
+- `Linux/` — System hardware/OS profile (`system_profile.md`), binary-decimal conversions, and CLI command outputs (`commands_output.txt`).
 - `ShellScripts/` — Executable Bash scripts (`sysinfo.sh`, `backup.sh`) and generated system report (`sysinfo_output.txt`).
-- `API/` — Live REST API responses (`github_profile.json`, `sample_posts.json`) and summary report (`api_summary.md`).
+- `API/` — Live REST API responses (`github_profile.json`, `sample_posts.json`) and formatted summary (`api_summary.md`).
 - `Portfolio/` — Personal developer portfolio (`index.html`, `style.css`, `script.js`).
-- `Screenshots/` — Execution and workflow screenshots.
+- `index.html` — Root landing page for GitHub Pages deployment.
+- `Screenshots/` — Execution and profile screenshots (to be added in the final step).
+
+## How to Run the Scripts
+
+```bash
+chmod +x ShellScripts/*.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ~/DeveloperPortfolio
