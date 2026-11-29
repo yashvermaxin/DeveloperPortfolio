@@ -1,5 +1,5 @@
 ==========================================
-System Information Report | Name: Yash Verma | Roll No: 2601010064 | Date: Sun Nov 29 09:37:17 AM UTC 2026
+System Information Report | Name: Yash Verma | Roll No: 2601010064 | Date: Sun Nov 29 09:41:04 AM UTC 2026
 ==========================================
 
 --- CPU Information ---
@@ -9,13 +9,13 @@ NUMA node0 CPU(s):                       0-2
 
 --- Memory Usage ---
                total        used        free      shared  buff/cache   available
-Mem:           3.3Gi       2.4Gi       225Mi        79Mi       881Mi       897Mi
+Mem:           3.3Gi       2.5Gi       140Mi        78Mi       933Mi       868Mi
 
 --- Top 3 Processes by CPU Usage ---
     PID COMMAND         %CPU %MEM
-   8503 ps               400  0.1
-   6716 firefox         14.7 13.6
-   3110 gnome-shell     11.8 15.6
+   8635 ps               200  0.1
+   6716 firefox         11.4 13.7
+   3110 gnome-shell     10.9 15.7
 
 ==========================================
 Report generated successfully
